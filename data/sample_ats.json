@@ -1,0 +1,37 @@
+{
+  "contact_info": {
+    "name": "Priyanka Kumari",
+    "cell_phone": "+91 98354 29774",
+    "email": "priyanka22600823@gmail.com"
+  },
+  "location_data": {
+    "city_name": "Aurangabad",
+    "state": "Bihar",
+    "country": "India"
+  },
+  "tagged_skills": [
+    "Python", 
+    "Angular", 
+    "Node.js", 
+    ".NET", 
+    "OpenCV", 
+    "Computer Vision"
+  ],
+  "work_history": [
+    {
+      "employer": "Indian Institute of Technology Guwahati",
+      "role": "Research Intern",
+      "from_date": "2025-05",
+      "to_date": "2025-06",
+      "desc": "Conducted rigorous research and technical evaluation of low-power data communication frameworks."
+    }
+  ],
+  "education_history": [
+    {
+      "institution": "National Institute of Technology Mizoram",
+      "degree": "B.Tech",
+      "major": "Computer Science and Engineering",
+      "grad_year": "2027"
+    }
+  ]
+}
